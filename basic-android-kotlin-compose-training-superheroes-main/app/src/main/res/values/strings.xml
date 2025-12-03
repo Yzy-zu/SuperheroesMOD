@@ -1,0 +1,31 @@
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+    <string name="app_name">Los Heroes</string>
+    <string name="hero1">El Robot</string>
+    <string name="description1">Es veloz y rapido</string>
+    <string name="hero2">Mujer Maravilla</string>
+    <string name="description2">En el dia y en la noche</string>
+    <string name="hero3">Flash</string>
+    <string name="description3">El mas veloz que puede existir</string>
+    <string name="hero4">Rayos Man</string>
+    <string name="description4">Atraviesa paredes y corta cosas</string>
+    <string name="hero5">El Hombre Electrico</string>
+    <string name="description5">Es electrizante</string>
+    <string name="hero6">Mujer Yoga</string>
+    <string name="description6">Habilidad de Estiramiento</string>
+</resources>
